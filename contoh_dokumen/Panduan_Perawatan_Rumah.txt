@@ -1,0 +1,55 @@
+Panduan Praktis Perawatan dan Perbaikan Rumah Tinggal
+Dokumen Referensi Chatbot Tanya-Jawab — Kelompok Data Mining 01MKMM002
+
+Dokumen ini berisi panduan ringkas perawatan dan perbaikan rumah tinggal yang dibagi ke dalam lima bab: cat dan pengecatan dinding, keramik dan lantai, atap dan talang air, instalasi listrik rumah, serta pipa dan sanitasi. Dokumen digunakan sebagai basis pengetahuan chatbot tanya-jawab dan sebagai data latih klasifikasi Naive Bayes dan SVM.
+
+BAB 1 CAT DAN PENGECATAN DINDING
+Cat tembok terbagi menjadi cat interior dan cat eksterior. Cat interior dirancang untuk dinding di dalam ruangan, sedangkan cat eksterior memiliki ketahanan terhadap sinar UV, hujan, dan jamur sehingga cocok untuk dinding luar.
+Sebelum mengecat, permukaan dinding harus bersih, kering, dan bebas dari debu serta minyak. Dinding yang retak rambut perlu ditutup dengan plamir atau dempul tembok lalu diamplas hingga rata.
+Dinding baru yang diplester sebaiknya dibiarkan mengering sekitar 28 hari sebelum dicat agar kadar air dan alkali di dalam plesteran turun.
+Cat dasar atau primer alkali resisting sealer digunakan untuk menutup pori dinding dan mencegah reaksi alkali yang membuat warna cat memudar atau belang.
+Pengecatan yang baik umumnya dilakukan dua lapis cat akhir dengan jeda pengeringan sekitar dua sampai empat jam antar lapisan, tergantung petunjuk pada kemasan.
+Kebutuhan cat dapat dihitung dengan membagi luas dinding dengan daya sebar cat. Rata-rata satu liter cat tembok mampu menutup sekitar 10 sampai 12 meter persegi untuk satu lapis.
+Kuas cocok untuk sudut dan bidang kecil, roller cocok untuk bidang dinding yang lebar, sedangkan spray gun memberikan hasil paling rata tetapi membutuhkan masking yang lebih teliti.
+Cat yang menggelembung atau mengelupas biasanya disebabkan oleh dinding lembap. Sumber rembesan air harus diperbaiki terlebih dahulu sebelum dinding dicat ulang.
+
+BAB 2 KERAMIK DAN LANTAI
+Keramik lantai dan granit tile memiliki tingkat penyerapan air yang berbeda. Granit tile atau homogeneous tile menyerap air kurang dari 0,5 persen sehingga lebih kuat dan tahan noda dibanding keramik biasa.
+Untuk kamar mandi dan area basah, pilih keramik bertekstur dengan permukaan anti selip agar penghuni tidak mudah terpeleset.
+Pemasangan keramik dapat menggunakan semen instan atau tile adhesive yang daya rekatnya lebih kuat dan lebih rapi dibanding adukan semen pasir biasa.
+Nat keramik berfungsi mengisi celah antar keramik, mencegah air masuk ke bawah keramik, dan memberi ruang muai. Lebar nat yang umum adalah 2 sampai 3 milimeter.
+Keramik yang kopong atau berbunyi saat diketuk menandakan adukan di bawahnya tidak padat. Keramik seperti ini berisiko retak atau terangkat dan sebaiknya dibongkar lalu dipasang ulang.
+Lantai kayu atau parket perlu dijaga dari kelembapan tinggi. Gunakan lap yang diperas hingga hampir kering dan hindari menyiram lantai kayu dengan air.
+Saat membeli keramik, tambahkan cadangan sekitar 5 sampai 10 persen dari luas ruangan untuk mengantisipasi potongan dan keramik yang pecah.
+Noda pada nat keramik dapat dibersihkan dengan campuran baking soda dan air menggunakan sikat kecil, lalu nat dilapisi grout sealer agar tidak mudah kotor kembali.
+
+BAB 3 ATAP DAN TALANG AIR
+Genteng tanah liat, genteng beton, genteng metal, dan atap spandek adalah jenis penutup atap yang umum di Indonesia. Genteng metal ringan dan cepat dipasang, sedangkan genteng tanah liat lebih sejuk.
+Kemiringan atap harus disesuaikan dengan jenis penutupnya. Genteng tanah liat umumnya membutuhkan kemiringan minimal sekitar 30 derajat agar air hujan mengalir lancar dan tidak merembes.
+Rangka atap baja ringan tahan rayap dan tidak lapuk, sedangkan rangka kayu perlu diberi obat anti rayap secara berkala.
+Atap bocor sering disebabkan oleh genteng yang retak atau bergeser, sambungan nok yang rusak, atau talang yang tersumbat.
+Kebocoran kecil pada sambungan atap dapat ditambal dengan sealant atau cat pelapis anti bocor berbahan elastomer yang lentur mengikuti pemuaian.
+Talang air harus dibersihkan dari daun dan sampah minimal sebelum musim hujan agar air tidak meluap dan merembes ke plafon.
+Plafon yang bernoda kuning kecokelatan atau melendut merupakan tanda adanya rembesan air dari atap yang perlu segera diperiksa.
+Pemasangan aluminium foil atau insulasi di bawah penutup atap membantu memantulkan panas matahari sehingga suhu di dalam rumah lebih sejuk.
+
+BAB 4 INSTALASI LISTRIK RUMAH
+MCB atau miniature circuit breaker berfungsi memutus aliran listrik secara otomatis ketika terjadi beban berlebih atau hubungan pendek arus.
+Jika MCB sering turun, kurangi pemakaian peralatan listrik secara bersamaan dan periksa apakah ada kabel atau peralatan yang korsleting.
+Kabel listrik rumah umumnya menggunakan kabel NYA untuk di dalam pipa conduit dan kabel NYM yang berselubung ganda untuk instalasi yang lebih aman.
+Ukuran kabel harus sesuai beban. Kabel 1,5 milimeter persegi umum dipakai untuk penerangan, sedangkan kabel 2,5 milimeter persegi dipakai untuk stopkontak.
+Instalasi listrik wajib dilengkapi grounding atau pembumian untuk mengalirkan arus bocor ke tanah dan melindungi penghuni dari sengatan listrik.
+Hindari menumpuk banyak steker pada satu stopkontak bercabang karena dapat menyebabkan panas berlebih dan memicu kebakaran.
+Sebelum memperbaiki stopkontak atau saklar, matikan MCB terlebih dahulu dan pastikan tidak ada tegangan menggunakan test pen.
+Lampu LED lebih hemat energi dibanding lampu pijar karena menghasilkan cahaya yang sama dengan daya listrik yang jauh lebih kecil dan umur pakai lebih panjang.
+
+BAB 5 PIPA DAN SANITASI
+Pipa PVC banyak digunakan untuk saluran air bersih dan air kotor, sedangkan pipa PPR tahan panas sehingga cocok untuk instalasi air panas dari water heater.
+Pipa air bersih umumnya berukuran setengah inci sampai satu inci, sedangkan pipa pembuangan kloset menggunakan ukuran tiga sampai empat inci.
+Saluran wastafel yang mampet dapat diatasi dengan plunger atau penyedot karet. Jika masih tersumbat, bersihkan leher angsa atau sifon di bawah wastafel.
+Leher angsa atau sifon menahan sedikit air di dalam pipa sehingga bau dari saluran pembuangan tidak naik ke dalam ruangan.
+Kloset yang airnya terus mengalir biasanya disebabkan oleh pelampung atau karet katup di tangki flush yang aus dan perlu diganti.
+Kebocoran pipa tersembunyi dapat dideteksi dengan menutup semua keran lalu mengamati meteran air. Jika angka meteran tetap berputar, kemungkinan ada pipa bocor.
+Septic tank perlu disedot secara berkala sekitar dua sampai lima tahun sekali tergantung ukuran tangki dan jumlah penghuni.
+Gunakan seal tape atau isolasi pipa pada ulir sambungan keran agar sambungan rapat dan tidak menetes.
+
